@@ -1,4 +1,4 @@
-![Gama](https://www.arcaxp.com.br/img/image3.png)
+> > ![Gama](https://www.arcaxp.com.br/img/image3.png)
 
 # Bem vindo ao **Show me the leads** Arca XP! 
 Landing Page que atende os requisitos do programa Gama Experience #34
